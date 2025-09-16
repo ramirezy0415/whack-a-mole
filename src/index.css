@@ -14,22 +14,22 @@ body {
 
 h1 {
   margin-bottom: 1rem;
-  color: #b45309;
+  color: #000000;
 }
 
-/* Buttons */
 button {
   padding: 0.5rem 1.25rem;
   border: none;
   border-radius: 999px;
-  background: #f59e0b;
-  color: white;
+  background: #b5b1ab;
+  color: rgb(0, 0, 0);
   font-weight: 600;
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.2);
   transition: transform 0.1s ease, background 0.15s ease;
 }
 button:hover {
-  background: #d97706;
+  background: #1b1b1b;
+  color: white;
   cursor: pointer;
   transform: translateY(-1px);
 }
@@ -45,14 +45,13 @@ button:active {
 }
 .scoreboard p {
   background: #fffbeb; /* pale yellow card */
-  border: 1px solid #fde68a;
+  border: 1px solid #000000a5;
   border-radius: 8px;
   padding: 0.5rem 0.75rem;
   font-weight: 500;
   min-width: 5ch;
 }
 
-/* Field Layout */
 .field {
   list-style: none;
   display: grid;
@@ -63,7 +62,6 @@ button:active {
   margin: 0 auto;
 }
 
-/* Burrows */
 .hole {
   background: url("./hole.png") no-repeat center/contain;
   border-radius: 50%;
@@ -71,7 +69,7 @@ button:active {
 }
 
 .hole.mole {
-  background: url("/mole.png") no-repeat center / 60%;
+  background: url("./mole.png") no-repeat center/contain;
   cursor: pointer;
   transform: scale(1.05);
 }
@@ -81,7 +79,7 @@ button:active {
 
 .chip {
   background: #fffbeb;
-  border: 1px solid #fde68a;
+  border: 1px solid #000000a5;
   border-radius: 999px;
   padding: 0.45rem 0.85rem;
   font-weight: 600;
@@ -92,18 +90,16 @@ button:active {
   flex-wrap: wrap;
 }
 
-/* timer bar container */
 .timer {
   width: min(420px, 90%);
   height: 8px;
-  background: #fde68a;
-  border: 1px solid #fcd34d;
+  background: #b5b5b5;
+  border: 1px solid #000000a5;
   border-radius: 999px;
   overflow: hidden;
   margin: 0.5rem auto 0;
 }
 
-/* the filling part */
 .timer-fill {
   height: 100%;
   background: linear-gradient(90deg, #f59e0b, #d97706);
